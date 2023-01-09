@@ -1,5 +1,3 @@
-# 학습한 내용
-
 ## HTTP Message 구조
 
 First Line + Header + Message Body로 구성
